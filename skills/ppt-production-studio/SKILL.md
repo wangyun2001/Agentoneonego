@@ -39,8 +39,17 @@ description: Build high-quality 16:9 PPT materials with strong logic consistency
 - 3-second core conclusion visibility
 - High signal-to-noise ratio
 - Grid alignment + style token consistency
+- Clear color system (title/accent/card/status blocks)
+- Card-based chunking for dense technical content
 - Presented vs Read-only dual-track when needed
 - End slide must include action owner + timeline
+
+## Visual QA checklist (hard gate)
+- At least 3 visual hierarchy levels (title/subtitle/body)
+- Strong contrast and readable body font size (>=10pt for dense cards)
+- One primary focal area per slide (avoid multiple competing highlights)
+- Consistent card spacing and alignment on 16:9 canvas
+- No text wall longer than 4 bullets per card in main view
 
 ## References
 - `references/ppt-methodology-summary.md`
