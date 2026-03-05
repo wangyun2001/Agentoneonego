@@ -117,6 +117,14 @@ Use this structure:
   - Is deployment secure and feasible?
 - Are there any slides that are feature-heavy but value-light? Rewrite them.
 
+## Review rubric (score 0-5 each)
+
+- Business clarity: problem, target user, expected action are explicit.
+- Capability mapping: Tech → Capability → Value is complete.
+- Trustworthiness: explainability, auditability, risk boundary are visible.
+- Scalability story: replication to new scenarios is concrete.
+- Visual executability: design can implement slide without ambiguity.
+
 ## Domain example anchor (repair agent platform)
 
 When user provides automotive repair AI context, map content as:
